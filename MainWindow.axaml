@@ -2,7 +2,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        mc:Ignorable="d" d:DesignWidth="450" d:DesignHeight="400"
+        mc:Ignorable="d" d:DesignWidth="450" d:DesignHeight="440"
         x:Class="_1Task_Lab19_PasswordGenerator_AvaloniaApp.MainWindow"
         Title="_1Task_Lab19_PasswordGenerator_AvaloniaApp">
 	<Border Padding="20" Background="#f0f2f5">
@@ -45,6 +45,40 @@
                      BorderBrush="#bdc3c7"
                      CornerRadius="8"
                      TextAlignment="Center"/>
+
+			<UniformGrid Rows="2" Columns="2" Margin="0,10,0,0" HorizontalAlignment="Center" ColumnSpacing="12" RowSpacing="10">
+				<StackPanel Spacing="12">
+
+					<Button x:Name="GenerateButton"
+							Content="Сгенерировать"
+							Width="200" Height="40"
+							Background="#27ae60" Foreground="White"
+							CornerRadius="8"
+							HorizontalAlignment="Center"/>
+					
+					<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="12">
+						<Button x:Name="CopyButton"
+								Content="Копировать"
+								Width="140" Height="35"
+								Background="#2980b9" Foreground="White"
+								CornerRadius="8"/>
+
+						<Button x:Name="ResetButton"
+								Content="Сброс"
+								Width="120" Height="35"
+								Background="#f39c12" Foreground="White"
+								CornerRadius="8"/>
+
+						<Button x:Name="ExitButton"
+								Content="Выход"
+								Width="120" Height="35"
+								Background="#e74c3c" Foreground="White"
+								CornerRadius="8"/>
+					</StackPanel>
+
+				</StackPanel>
+				
+			</UniformGrid>
 		</StackPanel>
 	</Border>
 </Window>
