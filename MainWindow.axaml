@@ -8,7 +8,7 @@
 	<Border Padding="20" Background="#f0f2f5">
 		<StackPanel Spacing="18">
 
-			<TextBlock Text="Генератор паролей"
+			<TextBlock Text="Password Generator"
                        FontSize="22"
                        FontWeight="Bold"
                        HorizontalAlignment="Center"
@@ -17,7 +17,7 @@
 			<Border Background="White" Padding="15" CornerRadius="12" BoxShadow="5 5 15 #88888840">
 				<StackPanel Spacing="12">
 					
-					<TextBlock Text="Выберите длину пароля:" FontWeight="SemiBold" Foreground="#34495e"/>
+					<TextBlock Text="Select password length:" FontWeight="SemiBold" Foreground="#34495e"/>
 					<ComboBox x:Name="LengthComboBox" SelectedIndex="0" Width="120">
 						<ComboBoxItem Content="6"/>
 						<ComboBoxItem Content="8"/>
@@ -26,11 +26,11 @@
 					</ComboBox>
 					
 					<CheckBox x:Name="SpecialSymbolsCheckBox"
-							  Content="Использовать спецсимволы"
+							  Content="Use special characters"
 							  Foreground="#34495e"/>
 					
 					<CheckBox x:Name="NumbersCheckBox"
-                              Content="Использовать цифры"
+                              Content="Use numbers"
                               IsChecked="True"
                               Foreground="#34495e"/>
 				</StackPanel>
@@ -50,7 +50,7 @@
 				<StackPanel Spacing="12">
 
 					<Button x:Name="GenerateButton"
-							Content="Сгенерировать"
+							Content="Generate"
 							Width="200" Height="40"
 							Background="#27ae60" Foreground="White"
 							CornerRadius="8"
@@ -58,19 +58,19 @@
 					
 					<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="12">
 						<Button x:Name="CopyButton"
-								Content="Копировать"
+								Content="Copy"
 								Width="140" Height="35"
 								Background="#2980b9" Foreground="White"
 								CornerRadius="8"/>
 
 						<Button x:Name="ResetButton"
-								Content="Сброс"
+								Content="Reset"
 								Width="120" Height="35"
 								Background="#f39c12" Foreground="White"
 								CornerRadius="8"/>
 
 						<Button x:Name="ExitButton"
-								Content="Выход"
+								Content="Exit"
 								Width="120" Height="35"
 								Background="#e74c3c" Foreground="White"
 								CornerRadius="8"/>
