@@ -19,10 +19,12 @@
 					
 					<TextBlock Text="Select password length:" FontWeight="SemiBold" Foreground="#34495e"/>
 					<ComboBox x:Name="LengthComboBox" SelectedIndex="0" Width="120">
-						<ComboBoxItem Content="6"/>
-						<ComboBoxItem Content="8"/>
-						<ComboBoxItem Content="12"/>
-						<ComboBoxItem Content="16"/>
+						<ComboBox.Items>
+							<x:Int32>6</x:Int32>
+							<x:Int32>8</x:Int32>
+							<x:Int32>12</x:Int32>
+							<x:Int32>16</x:Int32>
+						</ComboBox.Items>
 					</ComboBox>
 					
 					<CheckBox x:Name="SpecialSymbolsCheckBox"
@@ -54,30 +56,26 @@
 							Width="200" Height="40"
 							Background="#27ae60" Foreground="White"
 							CornerRadius="8"
-							HorizontalAlignment="Center"
-							Click="GenerateButton_Click"/>
+							HorizontalAlignment="Center"/>
 					
 					<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="12">
 						<Button x:Name="CopyButton"
 								Content="Copy"
 								Width="140" Height="35"
 								Background="#2980b9" Foreground="White"
-								CornerRadius="8"
-								Click="CopyButton_Click"/>
+								CornerRadius="8"/>
 
 						<Button x:Name="ResetButton"
 								Content="Reset"
 								Width="120" Height="35"
 								Background="#f39c12" Foreground="White"
-								CornerRadius="8"
-								Click="ResetButton_Click"/>
+								CornerRadius="8"/>
 
 						<Button x:Name="ExitButton"
 								Content="Exit"
 								Width="120" Height="35"
 								Background="#e74c3c" Foreground="White"
-								CornerRadius="8"
-								Click="ExitButton_Click"/>
+								CornerRadius="8"/>
 					</StackPanel>
 
 				</StackPanel>
