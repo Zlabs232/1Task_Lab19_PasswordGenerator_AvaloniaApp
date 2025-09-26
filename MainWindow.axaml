@@ -25,7 +25,14 @@
 						<ComboBoxItem Content="16"/>
 					</ComboBox>
 					
+					<CheckBox x:Name="SpecialSymbolsCheckBox"
+							  Content="Использовать спецсимволы"
+							  Foreground="#34495e"/>
 					
+					<CheckBox x:Name="NumbersCheckBox"
+                              Content="Использовать цифры"
+                              IsChecked="True"
+                              Foreground="#34495e"/>
 				</StackPanel>
 			</Border>
 		</StackPanel>
