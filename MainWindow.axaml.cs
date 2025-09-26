@@ -16,6 +16,8 @@ namespace _1Task_Lab19_PasswordGenerator_AvaloniaApp
 
             GenerateButton.Click += GenerateButton_Click;
             CopyButton.Click += CopyButton_Click;
+            ResetButton.Click += ResetButton_Click;
+            ExitButton.Click += ExitButton_Click;
         }
 
         private void GenerateButton_Click(object sender, RoutedEventArgs e)
@@ -48,5 +50,17 @@ namespace _1Task_Lab19_PasswordGenerator_AvaloniaApp
             }
         }
 
+        private void ResetButton_Click(object? sender, RoutedEventArgs e)
+        {
+            PasswordBox.Text = "";
+            LengthComboBox.SelectedIndex = 0;
+            SpecialSymbolsCheckBox.IsChecked = false;
+            NumbersCheckBox.IsChecked = true;
+        }
+
+        private void ExitButton_Click(object? sender, RoutedEventArgs e)
+        {
+            Close();
+        }
     }
 }
