@@ -35,6 +35,16 @@
                               Foreground="#34495e"/>
 				</StackPanel>
 			</Border>
+			
+			<TextBox x:Name="PasswordBox"
+					 IsReadOnly="True"
+					 FontSize="20"
+					 HorizontalAlignment="Stretch"
+                     Padding="10"
+                     Background="#ecf0f1"
+                     BorderBrush="#bdc3c7"
+                     CornerRadius="8"
+                     TextAlignment="Center"/>
 		</StackPanel>
 	</Border>
 </Window>
