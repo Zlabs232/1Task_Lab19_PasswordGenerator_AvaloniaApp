@@ -54,26 +54,30 @@
 							Width="200" Height="40"
 							Background="#27ae60" Foreground="White"
 							CornerRadius="8"
-							HorizontalAlignment="Center"/>
+							HorizontalAlignment="Center"
+							Click="GenerateButton_Click"/>
 					
 					<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="12">
 						<Button x:Name="CopyButton"
 								Content="Copy"
 								Width="140" Height="35"
 								Background="#2980b9" Foreground="White"
-								CornerRadius="8"/>
+								CornerRadius="8"
+								Click="CopyButton_Click"/>
 
 						<Button x:Name="ResetButton"
 								Content="Reset"
 								Width="120" Height="35"
 								Background="#f39c12" Foreground="White"
-								CornerRadius="8"/>
+								CornerRadius="8"
+								Click="ResetButton_Click"/>
 
 						<Button x:Name="ExitButton"
 								Content="Exit"
 								Width="120" Height="35"
 								Background="#e74c3c" Foreground="White"
-								CornerRadius="8"/>
+								CornerRadius="8"
+								Click="ExitButton_Click"/>
 					</StackPanel>
 
 				</StackPanel>
