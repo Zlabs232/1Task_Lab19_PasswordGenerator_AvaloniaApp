@@ -14,6 +14,20 @@
                        HorizontalAlignment="Center"
                        Foreground="#2c3e50"/>
 
+			<Border Background="White" Padding="15" CornerRadius="12" BoxShadow="5 5 15 #88888840">
+				<StackPanel Spacing="12">
+					
+					<TextBlock Text="Выберите длину пароля:" FontWeight="SemiBold" Foreground="#34495e"/>
+					<ComboBox x:Name="LengthComboBox" SelectedIndex="0" Width="120">
+						<ComboBoxItem Content="6"/>
+						<ComboBoxItem Content="8"/>
+						<ComboBoxItem Content="12"/>
+						<ComboBoxItem Content="16"/>
+					</ComboBox>
+					
+					
+				</StackPanel>
+			</Border>
 		</StackPanel>
 	</Border>
 </Window>
