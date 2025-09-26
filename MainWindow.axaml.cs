@@ -15,6 +15,7 @@ namespace _1Task_Lab19_PasswordGenerator_AvaloniaApp
             InitializeComponent();
 
             GenerateButton.Click += GenerateButton_Click;
+            CopyButton.Click += CopyButton_Click;
         }
 
         private void GenerateButton_Click(object sender, RoutedEventArgs e)
@@ -37,5 +38,15 @@ namespace _1Task_Lab19_PasswordGenerator_AvaloniaApp
 
             PasswordBox.Text = password;
         }
+
+        private void CopyButton_Click(object? sender, RoutedEventArgs e)
+        {
+            if (!string.IsNullOrEmpty(PasswordBox.Text))
+            {
+                var clipboard = TopLevel.GetTopLevel(this)?.Clipboard; //достпу к буферу
+                clipboard?.SetTextAsync(PasswordBox.Text); //копирка
+            }
+        }
+
     }
 }
